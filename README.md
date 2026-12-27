@@ -27,7 +27,7 @@ queue, and a retry policy.
 
 ```hcl
 module "orders_target" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-eventbridge-target-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-eventbridge-target-aws.git?ref=v1.1.0"
 
   # tf-label identity
   namespace = "eg"
